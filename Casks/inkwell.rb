@@ -1,6 +1,6 @@
 cask "inkwell" do
-  version "0.2.0"
-  sha256 "83d0d410a41728e8ec89c5d7fa2d47083d61218aaee5180dff6e41385c8be7ec"
+  version "0.2.1"
+  sha256 "b0236b4abf08029ba0d31dac1d83b45914e28440b4a8aff5ebfdc8ab4a37785b"
 
   url "https://github.com/devrahulbanjara/inkwell/releases/download/v#{version}/Inkwell-#{version}.dmg",
       verified: "github.com/devrahulbanjara/inkwell/"
